@@ -53,6 +53,7 @@
         <li>Built with Django, React, TypeScript, Mantine and the Claude API</li>
       </ul>
       <a href="https://ahmednourjamaleldin.github.io/Mutqin/"><img src="https://img.shields.io/badge/Try_it_live-2F81F7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Try it live" /></a>
+      <a href="https://github.com/AhmedNourJamalElDin/Mutqin"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
     </td>
   </tr>
 </table>
