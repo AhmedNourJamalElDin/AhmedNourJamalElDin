@@ -1,16 +1,15 @@
-### Hi there 👋
+# Hi, I'm Ahmed Nour Jamal El-Din 👋
 
-<!--
-**AhmedNourJamalElDin/AhmedNourJamalElDin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[LinkedIn](https://www.linkedin.com/in/anjd)
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Mutqin (مُتقِن)](https://github.com/AhmedNourJamalElDin/Mutqin)
+
+An Arabic quiz app. It turns study texts into multiple-choice questions that are grounded in the source, and you can take the quizzes offline.
+
+- Arabic-first, right-to-left interface
+- Every question is grounded in the source text, and Quran text is checked, never generated
+- Built with Django, React, TypeScript, Mantine and the Claude API
+
+**[Try it live →](https://ahmednourjamaleldin.github.io/Mutqin/)**
