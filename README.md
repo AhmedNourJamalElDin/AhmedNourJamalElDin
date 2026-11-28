@@ -1,12 +1,9 @@
 <div align="center">
 
-# Hi, I'm Ahmed Nour Jamal El-Din 👋
-
-<a href="https://github.com/AhmedNourJamalElDin">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Muslim;Product+Engineer;Software+Architect;Pro+in+anything+I+pick+up;Backend+%E2%80%A2+Frontend+%E2%80%A2+AI;Building+Arabic-first+apps" alt="Typing SVG" />
-</a>
-
-☪️ Muslim · 💼 Product Engineer at **XOnBoard**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <img src="assets/hero-light.svg" width="100%" alt="Ahmed Nour Jamal El-Din. Muslim. Product engineer at XOnBoard. Software architecture, IoT over MQTT, AI chatbots and Web3." />
+</picture>
 
 <p>
   <a href="https://www.linkedin.com/in/anjd"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
